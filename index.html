@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101d24">
+<meta name="description" content="Nexo, estudio de fisioterapia y movimiento. Explora las especialidades y consulta los horarios de demostración.">
+<title>Nexo — Fisioterapia y movimiento</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script defer src="api.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#inicio">Saltar al contenido</a>
+<header class="header">
+<div class="wrap nav">
+<a class="brand" href="#inicio" aria-label="Nexo, inicio"><span class="mark" aria-hidden="true"></span><span><b>nexo</b><small>FISIOTERAPIA</small></span></a>
+<button class="menu" type="button" aria-expanded="false" aria-controls="links">Menú</button>
+<nav id="links" aria-label="Principal"><a href="#especialidades">Especialidades</a><a href="#enfoque">Enfoque</a><a href="#equipo">Equipo</a><a href="#espacio">Espacio</a><a href="#contacto">Contacto</a></nav>
+<div class="nav-actions"><a class="button light" href="#reservas">Consultar horarios</a></div>
+</div>
+</header>
+<main id="inicio">
+<section class="hero" aria-labelledby="hero-title">
+<img class="hero-photo" src="assets/hero.webp" alt="Fisioterapeuta acompañando la movilidad de hombro de una paciente" fetchpriority="high">
+<div class="wrap hero-inner">
+<p class="eyebrow"><span></span> FISIOTERAPIA Y MOVIMIENTO · LIMA</p>
+<h1 id="hero-title">Volver a moverte.<br><em>Volver a ti.</em></h1>
+<p>Recupera la confianza en tu cuerpo con una fisioterapia que entiende cómo te mueves y lo que quieres volver a hacer.</p>
+<div class="hero-actions"><a class="button light" href="#reservas">Consultar horarios</a><a class="line-link" href="#enfoque">Conoce nuestro enfoque</a></div>
+<div class="hero-caption"><span></span> FISIOTERAPIA PERSONALIZADA</div>
+</div>
+</section>
+<div class="principles"><div class="wrap"><span>Evaluación individual</span><i></i><span>Rehabilitación activa</span><i></i><span>Acompañamiento continuo</span></div></div>
+
+<section id="especialidades" class="section wrap">
+<div class="section-head"><div><p class="eyebrow dark"><span></span> ESPECIALIDADES</p><h2>Distintos caminos, <em>un plan contigo.</em></h2></div><p>De retomar tu rutina a volver al deporte, partimos de lo que necesitas recuperar y trazamos un plan contigo.</p></div>
+<div class="specialties" aria-label="Explorar especialidades">
+<div class="special-photo"><img id="special-img" src="assets/sport.webp" alt="Valoración de movilidad de tobillo" loading="lazy"></div>
+<div class="special-list">
+<details open name="especialidad" data-image="sport" data-alt="Valoración de movilidad de tobillo"><summary>Fisioterapia deportiva</summary><p>Recuperación tras una lesión y preparación para retomar tu actividad deportiva con progresión.</p><a href="#reservas" class="line-link" data-service="0">Consultar horarios</a></details>
+<details name="especialidad" data-image="manual" data-alt="Fisioterapeuta apoyando el hombro durante una sesión"><summary>Fisioterapia musculoesquelética</summary><p>Evaluamos cómo se relacionan el dolor, la movilidad y tus actividades cotidianas para orientar tu tratamiento.</p><a href="#reservas" class="line-link" data-service="1">Consultar horarios</a></details>
+<details name="especialidad" data-image="exercise" data-alt="Paciente practicando un ejercicio de movimiento guiado"><summary>Rehabilitación posoperatoria</summary><p>Organizamos el avance por etapas y adaptamos los ejercicios a las indicaciones de tu equipo tratante.</p><a href="#reservas" class="line-link" data-service="2">Consultar horarios</a></details>
+</div>
+</div>
+</section>
+
+<section id="enfoque" class="philosophy">
+<div class="wrap philosophy-inner">
+  <div class="approach-intro"><p class="eyebrow"><span></span> NUESTRO ENFOQUE</p><h2>El movimiento <em>se recupera contigo.</em></h2><p>Partimos de tu historia y de lo que quieres volver a hacer. Acordamos un objetivo concreto para orientar cada sesión.</p><a class="line-link" href="#tratamientos">Explorar tratamientos</a><div class="motion" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><b></b></div></div>
+  <ol class="method"><li><span>01</span><div><h3>Evaluamos</h3><p>Observamos tu movilidad y las actividades que te cuestan. La evaluación nos da un punto de partida compartido.</p></div></li><li><span>02</span><div><h3>Trabajamos contigo</h3><p>Combinamos terapia y ejercicio según tus objetivos, con indicaciones que puedas aplicar entre sesiones.</p></div></li><li><span>03</span><div><h3>Ajustamos el plan</h3><p>Revisamos cómo respondes y adaptamos la carga y los ejercicios conforme avanzas.</p></div></li></ol>
+</div></section>
+
+<section id="tratamientos" class="section wrap">
+<div class="section-head"><div><p class="eyebrow dark"><span></span> TRATAMIENTOS</p><h2>Un plan que <em>evoluciona.</em></h2></div><p>Lo que encontramos en la evaluación orienta la combinación de técnicas y ejercicios durante el proceso.</p></div>
+<div class="treatments">
+<article><img src="assets/manual.webp" alt="Aplicación de terapia manual en el hombro" loading="lazy"><div class="treatment-copy"><h3>Terapia manual</h3><p>Técnicas aplicadas durante la sesión según tu evaluación.</p><p class="benefit">Objetivo · Facilitar la movilidad</p><a href="#manual-info" class="line-link" data-info>Conocer la terapia manual</a><template id="manual-info"><h2>Terapia manual</h2><p>El profesional elige las técnicas según la zona, la sensibilidad y el movimiento que necesitas recuperar. Puede combinarlas con ejercicio para incorporar esa movilidad a tu rutina.</p><a href="#reservas" class="button light" data-service="1">Consultar horarios</a></template></div></article>
+<article><img src="assets/exercise.webp" alt="Ejercicio terapéutico con banda de resistencia" loading="lazy"><div class="treatment-copy"><h3>Ejercicio terapéutico</h3><p>Movimientos activos con una carga que progresa según tu respuesta.</p><p class="benefit">Objetivo · Recuperar fuerza y control</p><a href="#ejercicio-info" class="line-link" data-info>Conocer el ejercicio terapéutico</a><template id="ejercicio-info"><h2>Ejercicio terapéutico</h2><p>Practicamos movimientos relacionados con tus actividades. Ajustamos la dificultad en sesión y acordamos qué ejercicios puedes repetir por tu cuenta.</p><a href="#reservas" class="button light" data-service="0">Consultar horarios</a></template></div></article>
+</div></section>
+
+<section id="equipo" class="team section"><div class="wrap"><div class="section-head"><div><p class="eyebrow dark"><span></span> EQUIPO · PERFILES ILUSTRATIVOS</p><h2>Personas que <em>te acompañan.</em></h2></div><p>Conoce a los profesionales y encuentra el perfil que mejor encaja con tu objetivo de recuperación.</p></div><div class="portraits"><figure><img src="assets/valeria.webp" alt="Retrato ilustrativo de Valeria Montes" loading="lazy"><figcaption><h3>Valeria Montes</h3><p>Fisioterapia musculoesquelética</p><button type="button" class="line-link" data-info="#valeria-info" aria-label="Conocer a Valeria Montes">Conocer al profesional</button><template id="valeria-info"><h2>Valeria Montes</h2><p class="benefit">Fisioterapia musculoesquelética · Perfil ilustrativo</p><p>Trabaja con personas que quieren recuperar movilidad para sus actividades cotidianas. Integra la evaluación del movimiento con ejercicios aplicables a la rutina.</p><a href="#reservas" class="button light" data-person="valeria">Consultar sus horarios</a></template></figcaption></figure><figure><img src="assets/diego.webp" alt="Retrato ilustrativo de Diego Salazar" loading="lazy"><figcaption><h3>Diego Salazar</h3><p>Fisioterapia deportiva</p><button type="button" class="line-link" data-info="#diego-info" aria-label="Conocer a Diego Salazar">Conocer al profesional</button><template id="diego-info"><h2>Diego Salazar</h2><p class="benefit">Fisioterapia deportiva · Perfil ilustrativo</p><p>Acompaña el retorno progresivo al deporte mediante ejercicios adaptados a las demandas de cada disciplina.</p><a href="#reservas" class="button light" data-person="diego">Consultar sus horarios</a></template></figcaption></figure><figure><img src="assets/camila.webp" alt="Retrato ilustrativo de Camila Rojas" loading="lazy"><figcaption><h3>Camila Rojas</h3><p>Rehabilitación posoperatoria</p><button type="button" class="line-link" data-info="#camila-info" aria-label="Conocer a Camila Rojas">Conocer al profesional</button><template id="camila-info"><h2>Camila Rojas</h2><p class="benefit">Rehabilitación posoperatoria · Perfil ilustrativo</p><p>Organiza la recuperación por etapas según las indicaciones del equipo tratante y la evolución de cada persona.</p><a href="#reservas" class="button light" data-person="camila">Consultar sus horarios</a></template></figcaption></figure><figure><img src="assets/mateo.webp" alt="Retrato ilustrativo de Mateo Vega" loading="lazy"><figcaption><h3>Mateo Vega</h3><p>Fisioterapia musculoesquelética y deportiva</p><button type="button" class="line-link" data-info="#mateo-info" aria-label="Conocer a Mateo Vega">Conocer al profesional</button><template id="mateo-info"><h2>Mateo Vega</h2><p class="benefit">Fisioterapia musculoesquelética y deportiva · Perfil ilustrativo</p><p>Integra el trabajo de movilidad, fuerza y control para ayudar a retomar actividades cotidianas y deportivas.</p><a href="#reservas" class="button light" data-person="mateo">Consultar sus horarios</a></template></figcaption></figure></div></div></section>
+
+<section id="espacio" class="section wrap">
+<div class="section-head"><div><p class="eyebrow dark"><span></span> INSTALACIONES · CONCEPTO VISUAL</p><h2>Espacio para <em>avanzar.</em></h2></div><p>Un estudio con zonas para la atención individual y el movimiento guiado.</p></div>
+<div class="gallery"><figure><img id="gallery-img" src="assets/studio.webp" alt="Estudio de fisioterapia con camillas y luz natural" loading="lazy"><figcaption id="gallery-caption" aria-live="polite">El estudio</figcaption></figure><div class="gallery-controls" role="group" aria-label="Ambientes de la clínica"><button type="button" data-slide="0" aria-pressed="true"><img src="assets/studio.webp" alt="" loading="lazy"><span>El estudio</span></button><button type="button" data-slide="1" aria-pressed="false"><img src="assets/consultorio.webp" alt="" loading="lazy"><span>Consultorio individual</span></button><button type="button" data-slide="2" aria-pressed="false"><img src="assets/sala-movimiento.webp" alt="" loading="lazy"><span>Sala de movimiento</span></button></div></div>
+</section>
+
+<section id="experiencias" class="experience section"><div class="wrap"><div class="section-head"><div><p class="eyebrow dark"><span></span> EXPERIENCIAS</p><h2>Historias de <em>recuperación.</em></h2></div><p>Testimonios de demostración con nombres ficticios.</p></div><div class="testimonials"><figure><p class="rating"><span aria-hidden="true">★★★★★</span><span class="sr-only">Valoración de 5 sobre 5</span></p><blockquote>«Volver a correr empezó por entender qué podía hacer hoy. Tener un plan claro me dio la confianza para seguir.»</blockquote><figcaption><strong>Lucía P.</strong><span>Ejercicio terapéutico · Retorno al deporte</span></figcaption></figure><figure><p class="rating"><span aria-hidden="true">★★★★★</span><span class="sr-only">Valoración de 5 sobre 5</span></p><blockquote>«Quería volver a subir escaleras con tranquilidad. Practicar los movimientos durante la sesión me ayudó a hacerlos en casa.»</blockquote><figcaption><strong>Martín R.</strong><span>Rehabilitación posoperatoria</span></figcaption></figure><figure><p class="rating"><span aria-hidden="true">★★★★☆</span><span class="sr-only">Valoración de 4 sobre 5</span></p><blockquote>«Pude explicar qué me costaba en el día a día y acordar pequeños cambios que podía incorporar a mi rutina.»</blockquote><figcaption><strong>Ana V.</strong><span>Terapia manual y ejercicio terapéutico</span></figcaption></figure></div></div></section>
+
+<section id="reservas" class="booking section">
+<div class="wrap booking-inner"><div class="booking-intro"><p class="eyebrow"><span></span> CONSULTA Y RESERVAS</p><h2>Encuentra <em>tu horario.</em></h2><p>Consulta la disponibilidad de tu profesional. Si encuentras un horario, puedes probar la solicitud de cita con datos ficticios.</p><button class="line-link" type="button" data-chat>Hablar con recepción</button></div>
+<form class="form" id="booking-form">
+  <div class="form-row"><div class="field"><label for="service">Especialidad</label><select id="service" name="service" required></select></div><div class="field"><label for="professional">Profesional</label><select id="professional" name="professional" required></select></div></div>
+  <div class="form-row"><div class="field"><label for="date">Fecha</label><select id="date" name="date" required></select></div><div class="field"><label for="time">Horario</label><select id="time" name="time" required></select></div></div>
+  <div class="availability"><p id="availability-label" role="status"></p><ul id="slots" aria-labelledby="availability-label"></ul></div>
+  <div class="form-row patient-fields"><div class="field"><label for="patient">Nombre de prueba</label><input id="patient" name="patient" required maxlength="70" minlength="2" placeholder="Ej. Ana Pérez"></div><div class="field"><label for="email">Correo de prueba</label><input id="email" name="email" type="email" required maxlength="120" placeholder="ana@example.com"></div></div>
+  <div class="form-submit"><button class="button light" type="submit">Solicitar cita</button><p class="form-note">Demostración. Usa datos ficticios.</p></div><p id="request-result" role="status"></p>
+</form></div></section>
+</main>
+<footer id="contacto"><div class="wrap footer-main">
+<div class="footer-brand"><a class="brand" href="#inicio"><span class="mark" aria-hidden="true"></span><span><b>nexo</b><small>FISIOTERAPIA</small></span></a><p>Estudio de fisioterapia y movimiento.</p></div>
+<div><h3>Ubicación de muestra</h3><p>Miraflores, Lima, Perú</p><a href="https://www.google.com/maps/search/?api=1&query=Miraflores%2C+Lima" target="_blank" rel="noopener">Ver la zona en el mapa</a></div>
+<div><h3>Horario de atención</h3><p>Lun–Vie 08:00–19:00<br>Sáb 09:00–13:00</p><a href="#reservas">Consultar horarios de cita</a></div>
+<div><h3>Contacto y redes</h3><p class="contact-demo">+51 9XX XXX XXX · Muestra</p><ul class="footer-links"><li><button type="button" class="line-link" id="whatsapp">WhatsApp</button></li><li><button type="button" class="line-link" data-contact="phone">Teléfono</button></li><li><button type="button" class="line-link" data-contact="instagram">Instagram</button></li><li><button type="button" class="line-link" data-contact="facebook">Facebook</button></li></ul></div>
+</div><div class="wrap footer-end"><span>Nexo · Clínica conceptual · Canales de contacto de demostración</span><a href="#inicio">Volver al inicio</a></div></footer>
+
+<button id="chat-toggle" class="chat-toggle" aria-expanded="false" aria-controls="chat-panel"><span class="chat-icon" aria-hidden="true"></span><span>Recepción</span></button>
+<section id="chat-panel" class="chat-panel" aria-label="Recepción virtual" hidden>
+<header><span class="chat-avatar">N</span><div><b>Recepción Nexo</b><small>Asistente virtual · Demo</small></div><button id="chat-close" aria-label="Cerrar recepción">×</button></header>
+<div id="messages" role="log" aria-label="Conversación"></div><div id="chat-options"></div>
+<form id="chat-form"><label class="sr-only" for="chat-input">Tu mensaje</label><input id="chat-input" placeholder="Escribe tu mensaje…" required maxlength="220"><button type="submit">Enviar</button></form>
+</section>
+
+<dialog id="info" aria-labelledby="info-title"><form method="dialog"><button type="submit" class="info-close" aria-label="Cerrar detalles">×</button></form><div id="info-body"></div></dialog>
+</body>
+</html>

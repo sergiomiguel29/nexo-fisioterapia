@@ -1,0 +1,27 @@
+NEXO · FISIOTERAPIA Y MOVIMIENTO
+
+Abre index.html para ver el sitio. Para ejecución local también puedes usar:
+  python -m http.server 8765
+Ejecuta el comando dentro de la carpeta nexo y abre http://localhost:8765.
+Para desplegar, sirve esta carpeta con un alojamiento estático y HTTPS.
+
+La consulta de horarios está disponible en la web y en recepción sin cuenta. El formulario permite simular una solicitud con nombre y correo ficticios. No hay envío. La franja solicitada queda ocupada para ese profesional hasta recargar la página. Los datos del paciente no se guardan.
+
+api.js concentra profesionales, disponibilidad y solicitudes. Reemplaza el adaptador para conectar una agenda real. Configura Nexo.contact con los canales oficiales: whatsapp (prefijo de país y número, solo dígitos), phone (número internacional), instagram y facebook (URLs de los perfiles). Sustituye el contenido de demostración por material autorizado de la clínica.
+
+Fotografías generadas con la herramienta integrada de ImageGen. Archivos finales en assets/ y prompts usados:
+
+HERO
+Cinematic 3:2 wide editorial photograph for a sophisticated Peruvian physiotherapy clinic website. At right of composition male Latino physical therapist in deep muted teal scrubs attentively supporting the outstretched shoulder and arm of female patient in dark sportswear sitting on an examination bench in a moody contemporary clinic. Therapist and patient both visible from waist up, strong human connection. Floor to ceiling frosted daylight windows on right, dark petroleum and smoky blue tones, natural warm skin, realistic anatomy, analog editorial photography, premium commercial campaign. Entire left fifth near black shadow, no text, no marks.
+
+ESPECIALIDADES, TRATAMIENTOS Y ESTUDIO
+Professional editorial photography contact sheet in a perfect 2x2 grid of equal landscape photos, no gutters, no lettering. Top left physical therapist providing ankle mobility therapy to female runner seated on bench in upscale studio, composition full and authentic. Top right close up of therapist hands gently supporting patient's shoulder in navy sportswear. Bottom left woman doing guided mobility exercise with elastic band. Bottom right contemporary high-end physiotherapy studio with oak battens, dark teal walls, big windows and treatment benches, no people. Cohesive muted petroleum navy, sage and soft ivory lighting. Each quadrant is a self contained photograph, no collage overlaps.
+
+RETRATOS
+Wide 3:2 landscape two-panel diptych of separate professionally photographed portraits, straight vertical center split, no frame or gutters. Left Peruvian female physiotherapist in dark petrol scrubs with dark hair pulled back and warm confident look, right Peruvian male sports physiotherapist wearing dark charcoal scrubs, short curly black hair. Both from waist up with airy space around head, each in own half against a consistent medium dark blue-green textured studio backdrop. High end editorial studio magazine photography, side lighting, no text or branding.
+
+GALERÍA DE INSTALACIONES
+undefined
+
+RETRATOS ADICIONALES
+Editorial staff photography for a premium Lima private physiotherapy studio. Single 3:2 wide diptych split exactly at center, independent waist-up portraits, one person per half, no gutters. Left: Peruvian woman physiotherapist in her late thirties, deep navy petrol scrubs, dark wavy shoulder-length hair, composed warm smile. Right: Peruvian male physiotherapist in his early forties with cropped hair and short neat beard, deep teal scrubs, calm open expression. Eye level, equal room above heads, centered within each half, textured dark blue-green studio wall, soft cinematic side lighting, natural skin. No lettering, logos or props.
